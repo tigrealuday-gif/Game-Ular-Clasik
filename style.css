@@ -1,0 +1,40 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #333;
+    color: #eee;
+    font-family: Arial, sans-serif;
+}
+
+canvas {
+    border: 2px solid #eee;
+    background-color: #000;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+#gameStatus {
+    margin-top: 15px;
+    font-size: 1.2em;
+    color: #ff4d4d;
+    font-weight: bold;
+}
+
+#restartButton {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    display: none; /* Sembunyikan saat game berjalan */
+}
